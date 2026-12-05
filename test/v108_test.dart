@@ -60,10 +60,10 @@ void main() {
   }
 
   group('version and prices', () {
-    test('AppInfo and pubspec are 1.0.14+18, fallback prices are new', () {
-      expect(AppInfo.version, '1.0.14');
+    test('AppInfo and pubspec are 1.0.15+19, fallback prices are new', () {
+      expect(AppInfo.version, '1.0.15');
       final pubspec = File('pubspec.yaml').readAsStringSync();
-      expect(pubspec, contains('version: 1.0.14+18'));
+      expect(pubspec, contains('version: 1.0.15+19'));
       expect(PlanLimits.monthlyPriceYen, 300);
       expect(PlanLimits.yearlyPriceYen, 3000);
       expect(PlanLimits.monthlyPriceLabel, '¥300');

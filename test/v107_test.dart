@@ -560,7 +560,7 @@ void main() {
     });
 
     test('職人の道具箱 lists the other construction apps, 見積 first then 工程表', () {
-      expect(ConstructionApps.others.length, 6);
+      expect(ConstructionApps.others.length, 7);
       expect(ConstructionApps.others.first, ConstructionApps.mitsumori);
       expect(ConstructionApps.others[1], ConstructionApps.koutei);
       expect(ConstructionApps.mitsumori.id, 6820367399);
@@ -572,7 +572,7 @@ void main() {
       expect(ConstructionApps.shokocho.id, 6819914622);
       expect(ConstructionApps.zaiseki.id, 6816288691);
       expect(ConstructionApps.nurimenseki.id, 6813789213);
-      expect(ConstructionApps.others.map((a) => a.id).toSet().length, 6);
+      expect(ConstructionApps.others.map((a) => a.id).toSet().length, 7);
       expect(ConstructionApps.others.any((a) => a.id == 6820335056), isFalse);
     });
   });

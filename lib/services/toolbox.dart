@@ -30,6 +30,12 @@ abstract final class ConstructionApps {
     blurb: '現場の工程を帯で見て、雨の順延もまとめてずらす',
   );
 
+  static const kyuyo = ConstructionApp(
+    id: 6832420784, // 給与明細・賃金台帳メーカー
+    name: '給与明細・賃金台帳メーカー',
+    blurb: '従業員の給与明細と賃金台帳を作る',
+  );
+
   static const shashinNippo = ConstructionApp(
     id: 6820176592,
     name: '写真日報くん',
@@ -58,6 +64,7 @@ abstract final class ConstructionApps {
   static const others = [
     mitsumori,
     koutei,
+    kyuyo,
     shashinNippo,
     shokocho,
     zaiseki,
