@@ -27,10 +27,10 @@ void main() {
     if (await directory.exists()) await directory.delete(recursive: true);
   });
 
-  test('version is 1.0.15+19 and StoreKit test prices match the store', () {
-    expect(AppInfo.version, '1.0.15');
+  test('version is 1.0.16+20 and StoreKit test prices match the store', () {
+    expect(AppInfo.version, '1.0.16');
     final pubspec = File('pubspec.yaml').readAsStringSync();
-    expect(pubspec, contains('version: 1.0.15+19'));
+    expect(pubspec, contains('version: 1.0.16+20'));
     final storekit = File('ios/Runner/Products.storekit').readAsStringSync();
     expect(storekit, contains('"displayPrice" : "300"'));
     expect(storekit, contains('"displayPrice" : "3000"'));
