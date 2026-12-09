@@ -115,7 +115,10 @@ class _ExportScreenState extends State<ExportScreen> {
                           if (ok) ReviewPrompt.onMonthEndSuccess();
                         }),
                     icon: Icon(premium ? Icons.ios_share : Icons.lock_outline),
-                    label: const Text('PDFを送る'),
+                    label: Text(
+                      premium ? 'PDFを送る' : 'PDFを送る\n（プレミアム）',
+                      textAlign: TextAlign.center,
+                    ),
                   ),
                 ),
               ),

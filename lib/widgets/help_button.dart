@@ -58,7 +58,7 @@ abstract final class HelpTexts {
   );
   static const summary = HelpText(
     '集計の画面',
-    '今月の現場別・職人別の人工と日当です。「出力」からCSVやPDFを、LINEやメールで送れます。',
+    '今月の現場別・職人別の人工と日当です。「出面表PDF・CSV」から送れます（プレミアム）。LINE用テキストは無料。',
   );
   static const roster = HelpText(
     '名簿の画面',
